@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>Error</h1>
+        <p>{{ mensaje }}</p>
+        <a class="link" href="{{ url_for('index') }}">Volver al menu</a>
+    </main>
+</body>
+</html>

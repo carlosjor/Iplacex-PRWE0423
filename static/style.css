@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.menu-home {
+    min-height: 100vh;
+    background-color: #d3d3d3;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 106px;
+    box-sizing: border-box;
+}
+
+.menu-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.menu-tile {
+    width: 168px;
+    height: 168px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.menu-tile:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+.menu-tile-1 {
+    background-color: #b82db7;
+}
+
+.menu-tile-2 {
+    background-color: #7eb611;
+}
+
+@media (max-width: 520px) {
+    .menu-grid {
+        flex-direction: column;
+    }
+
+    .menu-tile {
+        width: 200px;
+        height: 108px;
+        font-size: 24px;
+    }
+}
+
+.container {
+    max-width: 680px;
+    margin: 60px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.form {
+    margin: 22px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 280px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #005ec2;
+}
+
+.link {
+    color: #005ec2;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
